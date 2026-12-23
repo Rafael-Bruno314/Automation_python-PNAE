@@ -1,5 +1,7 @@
 # Automation_python-PNAE
 
+> **Nota:** projeto histórico/arquivado, mantido como registro do trabalho realizado. Os notebooks foram escritos para os sites e layouts da época e podem não rodar hoje sem ajustes.
+
 Automações desenvolvidas em Python para otimizar processos relacionados ao Programa Nacional de Alimentação Escolar (PNAE), atendendo às demandas do contrato da Emater com a Secretaria Estadual de Educação de Minas Gerais (SEE-MG). O projeto foi desenvolvido durante estágio supervisionado na Empresa de Assistência Técnica e Extensão Rural do Estado de Minas Gerais (EMATER-MG).
 
 **Link relacionado:**  
